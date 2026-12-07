@@ -1,2 +1,2 @@
 # C-programming
-My c programming practice programs
+My c programming practice program
